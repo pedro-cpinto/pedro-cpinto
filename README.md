@@ -16,7 +16,7 @@ I'm a Computer Science Engineering student at **ISEC** (Coimbra), focused on **s
 
 | Project | Description | Stack |
 |---|---|---|
-| **Medical Management Web App** | Clinic web app to schedule and manage appointments across different consultation types, backed by a patient database, currently in development | TypeScript · Django · Supabase |
+| **MyClinic** | Clinic web app to schedule and manage appointments across different consultation types, backed by a patient database, currently in development | TypeScript · Django · Supabase |
 | **Quiz Arena** | Team project (Scrum): web app with study rooms, timed step-by-step quiz resolution and AI-generated questions, connected to a REST backend | React · JavaScript · REST API |
 
 #### Programming Languages & Frameworks
