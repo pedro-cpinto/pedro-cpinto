@@ -23,7 +23,7 @@ I'm a Computer Science Engineering student at **ISEC** (Coimbra), focused on **s
 [![My Skills](https://skillicons.dev/icons?i=c,cpp,java,js,ts,kotlin,html,css,arduino,matlab)](https://skillicons.dev)
 
 #### Tools & Development Environment
-[![My Tools](https://skillicons.dev/icons?i=github,gitlab,firebase,vscode,vscodestudio,clion,blender,notion)](https://skillicons.dev)
+[![My Tools](https://skillicons.dev/icons?i=github,gitlab,firebase,vscode,vscodes,clion,blender,notion)](https://skillicons.dev)
 
 ---
 
